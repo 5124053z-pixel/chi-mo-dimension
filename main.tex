@@ -1,0 +1,207 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdfauthor={Akihiro Maeda},pdftitle={Pure dimension of spaces of superminimal surfaces of high degree in the four-sphere}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\ord}{\operatorname{ord}}
+\title{Pure dimension of spaces of superminimal surfaces of high degree in the four-sphere}
+\author{Akihiro Maeda}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove the pure dimension prediction of Chi and Mo for a fixed smooth complex curve of positive genus and degree at least $164$ times the genus. We use a linear series on a projective space of alternating tensors of rank four to bound the number of exceptional base points after imposing many prescribed base points. Simple base points over immersive points of the residual map allow a global correction by meromorphic sections. At the other base points we reduce the dimension estimate to polynomial contact equations on the affine line.
+\end{abstract}
+
+\section{Statement and notation}
+Let $X$ be a fixed smooth connected projective complex curve of genus $g\ge1$ and let $K=K_X$. Put $V=\CC^4$ with a nondegenerate alternating form $\omega$. A map to $\PP(V)$ is full if its image spans the target. For a line bundle $L$ of degree $d$, a tuple $F\in V\otimes H^0(L)$ is horizontal if
+\[
+ Q(F)=\omega(F,F')\,dz=0\quad\text{in } H^0(KL^2).
+\]
+Here and below derivatives are taken in local coordinates and frames. We use the equation also on tuples with common zeros. Let $\mathcal X_d$ be the space of full horizontal maps, with no quotient by automorphisms of the source or target. Let $\mathcal X(L)$ fix the isomorphism class of the pullback of $\OO(1)$. Dimensions refer to the underlying varieties.
+
+\begin{theorem}\label{main}
+For $d\ge164g$ the space $\mathcal X(L)$ is nonempty of pure dimension $2d-5g+4$ for every $L\in\Pic^d(X)$. The space $\mathcal X_d$ is nonempty of pure dimension $2d-4g+4$.
+\end{theorem}
+
+Through the twistor correspondence, linearly full horizontal holomorphic curves of degree $d$ in $\PP^3$ correspond to the branched superminimal immersions of $X$ into the round four-sphere of degree $d$ that are not totally geodesic, with one copy for each orientation \cite[Section 1.4]{C}. Theorem \ref{main} therefore says that the nontotally geodesic part of the space of branched superminimal immersions of $X$ into $S^4$ of degree $d$ has pure complex dimension $2d-4g+4$ for $d\ge164g$. This was conjectured by Chi and Mo \cite[Introduction]{CM}, and it is the case $n=2$ of \cite[Conjecture 1.2]{C}.
+
+Chi and Mo proved that, for $d\ge2g$, every irreducible component has dimension between $2d-4g+4$ and $2d-g+4$, the upper value being attained by the totally geodesic component \cite[Theorem 5]{CM}. For tori of degree six they showed that every nontotally geodesic component has dimension $12$ \cite[Proposition 9]{CM}. Chi proved that the lower value is attained by at least one component for $d=8g+1+3k$ \cite[Theorem 1]{Chi}, and Caniato constructed families of the predicted dimension along a sequence of degrees in every even-dimensional sphere \cite[Theorem 1.1]{C}. The numerical cutoffs here are sufficient bounds. The source and its complex structure remain fixed. No assertion about smoothness everywhere is needed.
+
+\section{Two linear maps on alternating tensors}
+Write $H=H^0(L)$ and let $\gamma:\bigwedge^2H\to H^0(KL^2)$ be $s\wedge t\mapsto s\,dt-t\,ds$. Put
+\[
+ Z(L)=\{[\alpha]\in\PP(\ker\gamma):\rk\alpha\le4\},
+ \qquad M_d=2d-5g-6 .
+\]
+There are no rank-two points since a zero Wronskian forces two sections to be dependent. Every point therefore has a four-dimensional support, the image of $\alpha:H^*\to H$. In symplectic coordinates a frame of the support representing the tensor gives four independent sections with $Q(F)=0$. In the opposite direction the tuple gives $[F_0\wedge F_1+F_2\wedge F_3]$. The fibre of independent tuples over a given point is a torsor for the conformal symplectic group of dimension eleven. Here the tuples are taken before dividing by scalars. Local sections exist by trivializing the tensor line and choosing symplectic frames. This description applies even at common zeros.
+
+For $d\ge153g$, put $n=h^0(L)=d+1-g$. The projective rank-at-most-four locus has dimension $4(n-4)+5$. The linear equations impose at most $h^0(KL^2)=2d+g-1$ conditions. Thus $Z(L)$ is nonempty and all its components have dimension at least $M_d$. We will prove equality on this compactification first.
+
+\begin{lemma}\label{finite}
+There is a finite morphism
+\[
+ Z(L)\longrightarrow \PP H^0(K^3L^2),\qquad
+ [\alpha]\longmapsto [\Lambda(F)],\qquad
+ \Lambda(F)=\omega(F',F'')(dz)^3 .
+\]
+If $F=sG$ with common zero divisor $A=(s)_0$ and base point free residual map $[G]$ of branch divisor $B$, then $\operatorname{div}\Lambda(F)\ge2A+2B$.
+\end{lemma}
+\begin{proof}
+The rule $u\wedge v\mapsto(u'v''-v'u'')(dz)^3$ on $\ker\gamma$ is linear and intrinsic. The extra terms in a change of frame or coordinate vanish by the Gaussian equation and its derivative. For a full tuple the section cannot be zero identically. Otherwise $\omega(F,F''')=0$ as well as $\omega(F,F')=\omega(F,F'')=0$, contradicting generic independence of $F,F',F'',F'''$. To see independence, put the four germs in a basis with distinct vanishing orders. The leading Wronskian coefficient is a nonzero multiple of their Vandermonde determinant. The linear system on $Z(L)$ has no base points and pulls back $\OO(1)$ to an ample line bundle, so the morphism is finite. Finally $\Lambda(F)=s^2\Lambda(G)$. Locally normalize one component of $G$ to one and write $G'=z^b U$ at a branch point of order $b$. Then $\omega(G',G'')=z^{2b}\omega(U,U')$.
+\end{proof}
+
+\section{Finding enough simple common zeros}
+Assume $d\ge153g$. Fix any irreducible component $Y$ of $Z(L)$ and choose $k=37g$ distinct points $p_i$ on $X$.
+
+\begin{lemma}\label{select}
+There is a point of $Y$ with common divisor $A=C+D$ and residual branch divisor $B$ such that $C$ is reduced and disjoint from $D+B$. Write $R=D_{\rm red}$, $c=\deg C$, $m=\deg D$, $r=\deg R$ and $b=\deg B$. Then
+\[
+ 26g\le c\le37g,\qquad r\le11g,\qquad m\le22g,\qquad b\le11g .
+\]
+\end{lemma}
+\begin{proof}
+Impose that all sections in the support vanish at the $p_i$, one point at a time. At $p$ this means $\iota_{\mathrm{ev}_p}\alpha=0$ in a local frame. This contraction lands in $H^0(L(-2p))$: its value vanishes by skew symmetry, and its derivative vanishes by $\gamma(\alpha)=0$. Thus this is a linear section of codimension at most $n-2$ in the ambient projective kernel. On the rank-four variety it is locally given by at most four equations, by evaluating a local basis of the support. In particular whenever the section is nonempty it has codimension at most four on every component it meets. Before each cut the available dimension is at least
+\[
+ M_d-4(k-1)=2d-153g-2\ \ge\ n-2.
+\]
+The projective dimension theorem guarantees a nonempty intersection at each step.
+
+Let $W$ be an irreducible component of the simultaneous intersection on $Y$. At a general point of $W$ write $m_i=\ord_{p_i}A\ge1$, $b_i=\ord_{p_i} B\ge0$. Write $u,v$ for the degrees of $A,B$ outside these marked points. These discrete data can be fixed on a dense constructible subset, by stratifying by the common divisor and the zeros of the residual derivative.
+
+We refine the bound of four local equations. In local frames on $Y$, the identities $\omega(F,F')=\omega(F,F'')=0$ give two linear relations on the four entries of $F(p_i)$ with coefficients depending regularly on the tuple. When $m_i=1,b_i=0$, the vectors $F'(p_i),F''(p_i)$ are independent, by factoring out the simple zero. When $m_i=1,b_i>0$ the first vector is nonzero, and when $m_i=2$ the second vector is nonzero. Inverting the corresponding minors eliminates entries in the ideal of the common zero. Hence
+\[
+ \dim W\ge M_d-\sum_i e_i,\qquad
+ e_i=\begin{cases}
+ 2 & m_i=1,\ b_i=0,\\
+ 3 & m_i=1,\ b_i>0\ \text{or }m_i=2,\\
+ 4 & m_i\ge3 .
+ \end{cases}
+\]
+This is the height bound for the ideal generated by the remaining entries on $Y$ and works even at singular points of $Y$.
+
+By Lemma \ref{finite}, the dimension of $W$ is bounded by that of its family of zero divisors of degree $N=2d+6g-6$. They contain $2\sum_i(m_i+b_i)p_i$ and twice an unspecified divisor of degree $u+v$. The latter divisor moves in at most $u+v$ parameters. Allowing the rest of the zeros to move freely gives
+\[
+ \dim W\le N-2\sum_i(m_i+b_i)-u-v .
+\]
+Combining the estimates yields
+\[
+ \sum_i \big(2m_i+2b_i-e_i\big)+u+v\le N-M_d=11g .
+\]
+The summand vanishes for a simple zero over an immersive point. In all other cases it is at least one, at least $m_i/2$, and at least $b_i$. Take $C$ to consist of the marked simple zeros over immersive points and put all remaining zeros, including the unmarked ones, in $D$. The four claimed bounds follow.
+\end{proof}
+
+\section{Global correction with jets held fixed}
+Fix a tuple from Lemma \ref{select} and write $F=sG$ with $G$ a tuple in $V\otimes H^0(M)$, $M=L(-C-D)$. Write $d_0=\deg M\ge94g$. At the points of $D$ keep the Taylor coefficients of the four sections through order $m_p+1$, $m_p=\ord_p D$. In the target keep coefficients through order $2m_p$. Set
+\[
+ U_0=V\otimes H^0(L(-D-2R)),\qquad
+ T_0=H^0(KL^2(-2D-R)).
+\]
+Both jet restrictions from the full source and target are onto since the two line bundles have degree greater than $2g-2$.
+
+\begin{lemma}\label{linear}
+The derivative $dQ_F$ maps $U_0$ onto $T_0$.
+\end{lemma}
+\begin{proof}
+Put $P=C-2R$. Dividing a variation by $s$ identifies $U_0$ with $V\otimes H^0(M(P))$. Dividing the right hand side by $s^2$ identifies $T_0$ with $H^0(KM^2(2C-R))$. The equation becomes
+\[
+ D_G H=(a'-2\omega(G',H))\,dz=\eta,\qquad a=\omega(G,H),
+\]
+since $Q(s(G+tH))=s^2 Q(G+tH)$. These identities apply also to meromorphic sections. The indicated pole and vanishing orders give the inclusion in the target.
+
+For regular local sections define $\mathcal P=\ker(V\otimes M\to M^2)$ by pairing with $G$. There are exact sequences
+\[
+ 0\to\mathcal J\to\mathcal P\xrightarrow{D_G} KM^2(-B)\to0,\qquad
+ 0\to\OO_X\xrightarrow{G}\mathcal J\to T_X(B)\to0.
+\]
+On $\mathcal P$ the operator is the bundle map given by $-2\omega(G',-)dz$. In a normalized frame $G'=z^{b_p}U$ with $G,U$ independent. They span a Lagrangian plane, giving the kernel and image as stated. Modulo $G$, the class of $U$ is the image of $z^{-b_p}\partial_z$.
+
+Now $\deg P=c-2r\ge4g$. Twisting by $P$ kills the first cohomology of both outer terms of the second sequence, since $2-2g+b+\deg P>2g-2$. Thus $H^1(\mathcal J(P))=0$. The rightmost term of the first sequence after twisting has degree $2g-2+2d_0-b+\deg P>2g-2$, so $H^1(\mathcal P(P))=0$ as well. Every $a\in H^0(M^2(P))$ lifts, and every error in $H^0(KM^2(P-B))$ can be corrected without changing $a$. Only the restriction of $D_G$ to the kernel of the pairing is twisted as a bundle map. On arbitrary meromorphic sections one uses the differential operator itself.
+
+It remains to choose $a$. At each point of $C$ prescribe its polar coefficient to match the double pole of $\eta$ by differentiation. No simple pole needs to be matched there since $C$ avoids $B$. At each point outside $C$ in the support of $B+R$, put $j=b_p+2\ord_p R$. In a normalized frame prescribe the primitive of $\eta$ with constant term zero modulo $z^{j+1}$. At $R$ this vanishes to order at least two as required. The number of coefficients prescribed on $M^2(P)$ is at most $c+2b+r$: the cost at $R$ is $b_p+1$ and elsewhere on $B$ it is $b_p+1$. The remaining degree is at least $2d_0-2b-3r>2g-2$, so all these jets can be interpolated. For any lift the pairing term has at most simple poles at $C$ and vanishes to order at least $j$ at the other prescribed points. Thus the error is in the required correction space.
+\end{proof}
+
+\section{The residual local equations}
+The derivative need not be onto the full target when common zeros have multiplicity. We estimate the dimension of the remaining equations by their lowest weighted terms.
+
+\begin{lemma}\label{poly}
+Fix $u\ne0$ in $V$ and $m\ge1$. Let $\mathcal L_m$ consist of
+\[
+ P(z)=u z^m+\sum_{i=0}^{m-1}x_i z^i,\qquad \omega(P,P')=0 .
+\]
+Then $\dim\mathcal L_m\le2m+1$. Its locus $x_{m-1}\in\CC u$ has dimension at most $2m$. For any $v\in u^\perp\setminus\CC u$, its locus $\omega(x_{m-1},v)=0$ also has dimension at most $2m$.
+\end{lemma}
+\begin{proof}
+Choose symplectic coordinates with $u=(1,0,0,0)$. Write $P=(a,b,c,e)$, with $a$ monic of degree $m$ and the others of degree at most $m-1$. Let $W(a,b)=ab'-a'b$. If $c,e$ are dependent, $W(a,b)=0$ forces $b=0$. The two dependent polynomials have at most $m+1$ parameters. If both their top coefficients vanish the bound drops to $m$ (also valid for $m=1$).
+
+If $c,e$ are independent, $\deg W(c,e)\le2m-4$ and $\deg W(a,b)=m+\deg b-1$. Thus $\deg b\le m-3$, with this case empty if $m<3$. For fixed $a,b$, the nonzero Wronskian $-W(a,b)$ leaves at most three parameters for $(c,e)$. Indeed, the Wronskian morphism on the Grassmannian of pencils of polynomials of degree at most $m-1$ is defined by a base point free linear subsystem of the Plücker system. It is finite by ampleness. Ordered bases with given nonzero Wronskian vary by $\operatorname{SL}_2$. This gives $m+(m-2)+3=2m+1$. If both top coefficients vanish, the bound on $\deg b$ improves to $m-5$, giving at most $2m-1$ parameters when this case occurs.
+
+In either case the top coefficient of $b$ vanishes and the coefficient pair $(c_{m-1},e_{m-1})$ is acted on by $\operatorname{SL}_2$. On the open subset where this pair is nonzero, the evaluation to $\CC^2\setminus\{0\}$ is equivariant and has isomorphic fibres by transitivity. The condition given by $v$ is a nontrivial linear equation on this pair, so lowers dimension there by one. The zero pair has already been treated.
+\end{proof}
+
+\begin{proposition}\label{height}
+At the tuple selected in Lemma \ref{select}, the common zero set of the coefficients of $Q$ has local dimension at most $4h^0(L)-h^0(KL^2)$.
+\end{proposition}
+\begin{proof}
+Choose a linear projection onto $T_0$ complementary to the target jets. By Lemma \ref{linear} the projected equations cut out a smooth germ of codimension $\dim T_0$. Moreover the source jets at $D+2R$ are independent coordinates on it, together with auxiliary coordinates. Indeed one can solve the projected equations in a complement of the derivative kernel inside $U_0$, leaving the jet coordinates untouched.
+
+Work in the completed local ring of this smooth germ. At one exceptional point write $m=\ord_p D$. Write the varying tuple as $\sum_{i\ge0}F_i z^i$ in a fixed coordinate and frame. The central tuple starts with $u z^m+v z^{m+1}$, where $u\ne0$ and $\omega(u,v)=0$. If $v$ is proportional to $u$ we arrange $v=0$ by a fixed unit change of frame. Set
+\[
+ F_i=x_i\ (i<m),\qquad F_m=u+\xi,\qquad F_{m+1}=v+\zeta .
+\]
+All these deviations at all exceptional points are independent coordinates. The higher coefficients are power series in them and the auxiliary coordinates. Give the $x_i$ weight $2(m-i)$ at their respective point, and all other coordinates weight one.
+
+The coefficient of $z^l$ in $Q/dz$ is
+\[
+ q_l=\sum_{i<j,\ i+j=l+1}(j-i)\omega(F_i,F_j).
+\]
+For $0\le l\le2m-2$ its lowest weight part is the corresponding coefficient of $\omega(P,P')$ from Lemma \ref{poly}, of weight $2(2m-l-1)$. A term with $j>m$ has strictly larger weight even if $F_j$ has nonzero constant term. For the last two coefficients the initial forms are
+\[
+\begin{array}{c|cc}
+ & q_{2m-1} & q_{2m}\\ \hline
+ v=0 & 2\omega(x_{m-1},\zeta) & \omega(u,\zeta)\\
+ v\notin\CC u & 2\omega(x_{m-1},v) &
+ \omega(u,\zeta)+\omega(\xi,v).
+\end{array}
+\]
+In the first column the next possible terms with $j\ge m+2$ have weight at least four. In the second column they have weight at least two. Hence no higher coefficients, including those depending on other points, enter the displayed forms.
+
+The first $2m-1$ equations impose codimension at least $2m-1$ in the $4m$ variables $x_i$. If $v\notin\CC u$, the first column adds the bound in Lemma \ref{poly}, and the second imposes one equation on $\zeta$. If $v=0$ and $x_{m-1}\notin\CC u$, the two equations are independent on $\zeta$. If $v=0$ and $x_{m-1}\in\CC u$, the dimension bound on that locus saves one condition, and $\omega(u,\zeta)=0$ saves the other. Thus the initial equations have codimension at least $2m+1$ in every case, including $m=1$.
+
+The variable sets are disjoint across points. For the positive integral weight filtration the associated graded quotient has the same dimension as the completed local quotient, and the initial ideal contains the forms just computed. Equivalently, the weighted filtration and the maximal ideal filtration are linearly comparable: if $F_k$ is spanned by the monomials of weight at least $k$ and $w$ is the largest weight, then $\mathfrak m^k\subset F_k\subset\mathfrak m^{\lceil k/w\rceil}$. Hence the lengths of the truncations $\widehat{\mathcal O}/(I+F_k)$, with $I$ the ideal of the remaining equations in the completed local ring $\widehat{\mathcal O}$ of the germ, are bounded above and below by Hilbert--Samuel functions of $\widehat{\mathcal O}/I$, and they have the same growth exponent. Thus the remaining codimension is at least $\sum_{p\in R}(2m_p+1)=\dim H^0(KL^2)-\dim T_0$. Adding the projected equations proves the proposition.
+\end{proof}
+
+\section{Removing the common zeros}
+\begin{proof}[Proof of Theorem \ref{main}]
+For $d\ge153g$, every component of $Z(L)$ contains a point as in Lemma \ref{select}. Proposition \ref{height} bounds its dimension by
+\[
+ 4h^0(L)-h^0(KL^2)-11=2d-5g-6=M_d.
+\]
+The lower bound in Section 2 therefore gives pure dimension on the compactification.
+
+For $d\ge164g$, suppose a component has general common divisor of degree $a>0$. By Lemma \ref{finite} its dimension is at most $N-a$ because the zero divisor of $\Lambda$ contains twice this moving divisor. Thus $a\le11g$. Now $d-a\ge153g$, so the compactified result applies to every $L(-A)$ with $\deg A=a$. The locus under consideration is covered by the family of $Z(L(-A))$ over the symmetric product $X^{(a)}$. Multiplication by the canonical section of $\OO(A)$ on the support gives the required inclusion, since the Gaussian equation is multiplied by its square. This family has dimension at most
+\[
+ a+M_{d-a}=M_d-a<M_d ,
+\]
+a contradiction. All these incidences are algebraic: the spaces of sections form vector bundles by cohomology and base change in the indicated range. Consequently the base point free locus is nonempty and dense in each component. Projective frames add ten dimensions, proving the fixed line bundle formula.
+
+Finally the parameter space of independent base point free projective tuples over $\Pic^d(X)$ is open in a projective bundle of relative dimension $4h^0(L)-1$. Locally the contact equation imposes $h^0(KL^2)$ equations. Thus every component of $\mathcal X_d$ has dimension at least $g+2d-5g+4$. The fixed bundle formula gives this same upper bound, proving the claim.
+\end{proof}
+
+\paragraph{Disclosure.}
+OpenAI Codex assisted with the mathematical arguments, drafting and the computer checks. Claude assisted with the literature review and a check of the argument. This preprint has not undergone independent human peer review.
+
+\begin{thebibliography}{9}
+\bibitem{CM} Q.-S. Chi and X. Mo, The moduli space of branched superminimal surfaces of a fixed degree, genus and conformal structure in the four-sphere, Osaka J. Math. 33 (1996), 669--696. \url{https://doi.org/10.18910/6329}
+\bibitem{Chi} Q.-S. Chi, The dimension of the moduli space of superminimal surfaces of a fixed degree and conformal structure in the 4-sphere, Tohoku Math. J. 52 (2000), 299--308. \url{https://doi.org/10.2748/tmj/1178224613}
+\bibitem{C} R. Caniato, High-Dimensional Families of Minimal Surfaces of Arbitrary Genus in Round Spheres, preprint (2026). \url{https://arxiv.org/abs/2609.09016}
+\end{thebibliography}
+\end{document}
