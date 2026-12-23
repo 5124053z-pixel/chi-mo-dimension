@@ -6,6 +6,8 @@
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
 \newcommand{\PP}{\mathbb P}
 \newcommand{\OO}{\mathcal O}
 \newcommand{\CC}{\mathbb C}
@@ -32,9 +34,13 @@ Here and below derivatives are taken in local coordinates and frames. We use the
 For $d\ge164g$ the space $\mathcal X(L)$ is nonempty of pure dimension $2d-5g+4$ for every $L\in\Pic^d(X)$. The space $\mathcal X_d$ is nonempty of pure dimension $2d-4g+4$.
 \end{theorem}
 
-Through the twistor correspondence, linearly full horizontal holomorphic curves of degree $d$ in $\PP^3$ correspond to the branched superminimal immersions of $X$ into the round four-sphere of degree $d$ that are not totally geodesic, with one copy for each orientation \cite[Section 1.4]{C}. Theorem \ref{main} therefore says that the nontotally geodesic part of the space of branched superminimal immersions of $X$ into $S^4$ of degree $d$ has pure complex dimension $2d-4g+4$ for $d\ge164g$. This was conjectured by Chi and Mo \cite[Introduction]{CM}, and it is the case $n=2$ of \cite[Conjecture 1.2]{C}.
+Through the twistor correspondence, linearly full horizontal holomorphic curves of degree $d$ in $\PP^3$ correspond to the branched superminimal immersions of $X$ into the round four-sphere of degree $d$ that are not totally geodesic, with one copy for each orientation \cite[Section 1.4]{C}. Theorem \ref{main} therefore says that the nontotally geodesic part of the space of branched superminimal immersions of $X$ into $S^4$ of degree $d$ has pure complex dimension $2d-4g+4$ for $d\ge164g$. For large degrees this was conjectured by Chi and Mo \cite[p.~671]{CM}, without a specified bound on the degree, and it is the case $n=2$ of \cite[Conjecture 1.2]{C}.
 
-Chi and Mo proved that, for $d\ge2g$, every irreducible component has dimension between $2d-4g+4$ and $2d-g+4$, the upper value being attained by the totally geodesic component \cite[Theorem 5]{CM}. For tori of degree six they showed that every nontotally geodesic component has dimension $12$ \cite[Proposition 9]{CM}. Chi proved that the lower value is attained by at least one component for $d=8g+1+3k$ \cite[Theorem 1]{Chi}, and Caniato constructed families of the predicted dimension along a sequence of degrees in every even-dimensional sphere \cite[Theorem 1.1]{C}. The numerical cutoffs here are sufficient bounds. The source and its complex structure remain fixed. No assertion about smoothness everywhere is needed.
+Chi and Mo proved that, for $d\ge2g$, every irreducible component has dimension between $2d-4g+4$ and $2d-g+4$, the upper value being attained by the totally geodesic component \cite[Theorem 5]{CM}. For tori of degree six they showed that every nontotally geodesic component has dimension $12$ \cite[Proposition 9]{CM}. Chi proved that the lower value is attained by at least one component for $d=8g+1+3k$ \cite[Theorem 1]{Chi}, and Caniato constructed families of the predicted dimension along a sequence of degrees in every even-dimensional sphere \cite[Theorem 1.1]{C}. For $g=1$ the conclusion of Theorem \ref{main} holds for all $d\ge6$ \cite{M1}. For all $n\ge2$ and sufficiently large $d$, without an explicit bound, the pure dimension statement is proved in \cite{M2}. The numerical cutoffs here are sufficient bounds. The source and its complex structure remain fixed. No assertion about smoothness everywhere is needed.
+
+\begin{remark}
+Some lower bound on the degree is necessary when $g\ge2$. Let $X$ be hyperelliptic with double covering $\pi:X\to\PP^1$. Chi and Mo used pullbacks along $\pi$ to describe horizontal curves of small degree \cite[Section 4]{CM}. For $k\ge3$ the full horizontal maps $f:\PP^1\to\PP^3$ of degree $k$ form a nonempty space of pure dimension $2k+4$ \cite{Lo,Ve}. The map $f\mapsto f\circ\pi$ is injective, and $f\circ\pi$ is again full and horizontal. Thus $\mathcal X_{2k}$ has a component of dimension at least $2k+4$. For $d=2k$ this is larger than $2d-4g+4$ exactly when $d<4g$. Hence the conclusion of Theorem \ref{main} fails for hyperelliptic $X$ in every even degree $6\le d<4g$. In particular a bound that is valid for all curves of genus $g\ge2$ must exceed $4g-2$. We do not know what happens for $4g-2<d<164g$.
+\end{remark}
 
 \section{Two linear maps on alternating tensors}
 Write $H=H^0(L)$ and let $\gamma:\bigwedge^2H\to H^0(KL^2)$ be $s\wedge t\mapsto s\,dt-t\,ds$. Put
@@ -203,5 +209,9 @@ OpenAI Codex assisted with the mathematical arguments, drafting and the computer
 \bibitem{CM} Q.-S. Chi and X. Mo, The moduli space of branched superminimal surfaces of a fixed degree, genus and conformal structure in the four-sphere, Osaka J. Math. 33 (1996), 669--696. \url{https://doi.org/10.18910/6329}
 \bibitem{Chi} Q.-S. Chi, The dimension of the moduli space of superminimal surfaces of a fixed degree and conformal structure in the 4-sphere, Tohoku Math. J. 52 (2000), 299--308. \url{https://doi.org/10.2748/tmj/1178224613}
 \bibitem{C} R. Caniato, High-Dimensional Families of Minimal Surfaces of Arbitrary Genus in Round Spheres, preprint (2026). \url{https://arxiv.org/abs/2609.09016}
+\bibitem{Lo} B. Loo, The space of harmonic maps of $S^2$ into $S^4$, Trans. Amer. Math. Soc. 313 (1989), 81--102.
+\bibitem{M1} A. Maeda, Pure dimension of spaces of superminimal tori in the four-sphere, preprint (2026). \url{https://doi.org/10.5281/zenodo.25520690}
+\bibitem{M2} A. Maeda, Pure dimension of the space of full superminimal surfaces in an even-dimensional sphere, preprint (2026). \url{https://doi.org/10.5281/zenodo.25530318}
+\bibitem{Ve} J.-L. Verdier, Applications harmoniques de $S^2$ dans $S^4$, in: Geometry today (Rome, 1984), Progr. Math. 60, Birkh\"auser, 1985, 267--282.
 \end{thebibliography}
 \end{document}
