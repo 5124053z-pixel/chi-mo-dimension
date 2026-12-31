@@ -20,7 +20,7 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-We prove the pure dimension prediction of Chi and Mo for a fixed smooth complex curve of positive genus and degree at least $100g+3$, where $g$ is the genus. We use a linear series on a projective space of alternating tensors of rank four to bound the number of exceptional base points after imposing many prescribed base points. Simple base points over immersive points of the residual map allow a global correction by meromorphic sections. At the other base points we reduce the dimension estimate to polynomial contact equations on the affine line.
+We prove the pure dimension prediction of Chi and Mo for a fixed smooth complex curve of positive genus and degree at least $100g-3$, where $g$ is the genus. We use a linear series on a projective space of alternating tensors of rank four to bound the number of exceptional base points after imposing many prescribed base points. Simple base points over immersive points of the residual map allow a global correction by meromorphic sections. At the other base points we reduce the dimension estimate to polynomial contact equations on the affine line.
 \end{abstract}
 
 \section{Statement and notation}
@@ -31,10 +31,10 @@ Let $X$ be a fixed smooth connected projective complex curve of genus $g\ge1$ an
 Here and below derivatives are taken in local coordinates and frames. We use the equation also on tuples with common zeros. Let $\mathcal X_d$ be the space of full horizontal maps, with no quotient by automorphisms of the source or target. Let $\mathcal X(L)$ fix the isomorphism class of the pullback of $\OO(1)$. Dimensions refer to the underlying varieties.
 
 \begin{theorem}\label{main}
-For $d\ge100g+3$ the space $\mathcal X(L)$ is nonempty of pure dimension $2d-5g+4$ for every $L\in\Pic^d(X)$. The space $\mathcal X_d$ is nonempty of pure dimension $2d-4g+4$.
+For $d\ge100g-3$ the space $\mathcal X(L)$ is nonempty of pure dimension $2d-5g+4$ for every $L\in\Pic^d(X)$. The space $\mathcal X_d$ is nonempty of pure dimension $2d-4g+4$.
 \end{theorem}
 
-Through the twistor correspondence, linearly full horizontal holomorphic curves of degree $d$ in $\PP^3$ correspond to the branched superminimal immersions of $X$ into the round four-sphere of degree $d$ that are not totally geodesic, with one copy for each orientation \cite[Section 1.4]{C}. Theorem \ref{main} therefore says that the nontotally geodesic part of the space of branched superminimal immersions of $X$ into $S^4$ of degree $d$ has pure complex dimension $2d-4g+4$ for $d\ge100g+3$. For large degrees this was conjectured by Chi and Mo \cite[p.~671]{CM}, without a specified bound on the degree, and it is the case $n=2$ of \cite[Conjecture 1.2]{C}.
+Through the twistor correspondence, linearly full horizontal holomorphic curves of degree $d$ in $\PP^3$ correspond to the branched superminimal immersions of $X$ into the round four-sphere of degree $d$ that are not totally geodesic, with one copy for each orientation \cite[Section 1.4]{C}. Theorem \ref{main} therefore says that the nontotally geodesic part of the space of branched superminimal immersions of $X$ into $S^4$ of degree $d$ has pure complex dimension $2d-4g+4$ for $d\ge100g-3$. For large degrees this was conjectured by Chi and Mo \cite[p.~671]{CM}, without a specified bound on the degree, and it is the case $n=2$ of \cite[Conjecture 1.2]{C}.
 
 Chi and Mo proved that, for $d\ge2g$, every irreducible component has dimension between $2d-4g+4$ and $2d-g+4$, the upper value being attained by the totally geodesic component \cite[Theorem 5]{CM}. For tori of degree six they showed that every nontotally geodesic component has dimension $12$ \cite[Proposition 9]{CM}. Chi proved that the lower value is attained by at least one component for $d=8g+1+3k$ \cite[Theorem 1]{Chi}, and Caniato constructed families of the predicted dimension along a sequence of degrees in every even-dimensional sphere \cite[Theorem 1.1]{C}. For $g=1$ the conclusion of Theorem \ref{main} holds for all $d\ge6$ \cite{M1}. For all $n\ge2$ and sufficiently large $d$, without an explicit bound, the pure dimension statement is proved in \cite{M2}. The numerical cutoffs here are sufficient bounds. The source and its complex structure remain fixed. No assertion about smoothness everywhere is needed.
 
@@ -46,7 +46,7 @@ Some lower bound on the degree is necessary when $g\ge2$. Let $\pi:X\to\PP^1$ be
 
 For hyperelliptic $X$ and $e=2$ these are the even degrees $6\le d<4g$. In particular a bound that is valid for all curves of genus $g\ge2$ must exceed $4g-2$. For trigonal $X$ and $e=3$ they are the degrees divisible by three with $9\le d<3g$. In general let $\gamma$ be the gonality of $X$. By Brill--Noether theory $\gamma\le(g+3)/2$, so $3(\gamma-1)<2g$ as soon as $g\ge4$. Hence for every curve of genus $g\ge4$, and for every hyperelliptic curve of genus two or three, the conclusion of Theorem \ref{main} fails in degree $3\gamma$.
 
-The bound $2ge/(e-1)$ decreases with $e$, so all degrees obtained in this way lie below $2g\gamma/(\gamma-1)$. For a curve of the maximal gonality $\lfloor(g+3)/2\rfloor$, in particular for a general curve, this is at most $2g+4$. We do not know what happens for $4g-2<d<100g+3$, nor whether a smaller bound depending on the gonality suffices.
+The bound $2ge/(e-1)$ decreases with $e$, so all degrees obtained in this way lie below $2g\gamma/(\gamma-1)$. For a curve of the maximal gonality $\lfloor(g+3)/2\rfloor$, in particular for a general curve, this is at most $2g+4$. We do not know what happens for $4g-2<d<100g-3$, nor whether a smaller bound depending on the gonality suffices.
 \end{remark}
 
 \section{Two linear maps on alternating tensors}
@@ -57,7 +57,7 @@ Write $H=H^0(L)$ and let $\gamma:\bigwedge^2H\to H^0(KL^2)$ be $s\wedge t\mapsto
 \]
 There are no rank-two points since a zero Wronskian forces two sections to be dependent. Every point therefore has a four-dimensional support, the image of $\alpha:H^*\to H$. In symplectic coordinates a frame of the support representing the tensor gives four independent sections with $Q(F)=0$. In the opposite direction the tuple gives $[F_0\wedge F_1+F_2\wedge F_3]$. The fibre of independent tuples over a given point is a torsor for the conformal symplectic group of dimension eleven. Here the tuples are taken before dividing by scalars. Local sections exist by trivializing the tensor line and choosing symplectic frames. This description applies even at common zeros.
 
-For $d\ge89g+3$, put $n=h^0(L)=d+1-g$. The projective rank-at-most-four locus has dimension $4(n-4)+5$. The linear equations impose at most $h^0(KL^2)=2d+g-1$ conditions. Thus $Z(L)$ is nonempty and all its components have dimension at least $M_d$. We will prove equality on this compactification first.
+For $d\ge89g-3$, put $n=h^0(L)=d+1-g$. The projective rank-at-most-four locus has dimension $4(n-4)+5$. The linear equations impose at most $h^0(KL^2)=2d+g-1$ conditions. Thus $Z(L)$ is nonempty and all its components have dimension at least $M_d$. We will prove equality on this compactification first.
 
 \begin{lemma}\label{finite}
 There is a finite morphism
@@ -73,12 +73,12 @@ The rule $u\wedge v\mapsto(u'v''-v'u'')(dz)^3$ on $\ker\gamma$ is linear and int
 \end{proof}
 
 \section{Finding enough simple common zeros}
-Assume $d\ge89g+3$. Fix any irreducible component $Y$ of $Z(L)$ and choose $k=37g$ distinct points $p_i$ on $X$.
+Assume $d\ge89g-3$. Fix any irreducible component $Y$ of $Z(L)$ and choose $k=37g-3$ distinct points $p_i$ on $X$.
 
 \begin{lemma}\label{select}
 There is a point of $Y$ with common divisor $A=C+D$ and residual branch divisor $B$ such that $C$ is reduced and disjoint from $D+B$. Write $R=D_{\rm red}$, $c=\deg C$, $m=\deg D$, $r=\deg R$ and $b=\deg B$. Then
 \[
- 26g\le c\le37g,\qquad r\le11g,\qquad m\le22g,\qquad b\le11g .
+ 26g-3\le c\le37g-3,\qquad r\le11g,\qquad m\le22g,\qquad b\le11g .
 \]
 \end{lemma}
 \begin{proof}
@@ -112,7 +112,7 @@ In each of the cases defining $e_i$ one has $e_i\le m_i+b_i+1$, that is, $e_i-2\
 \]
 For $j\le k-1$ the right hand side is at least
 \[
- M_d-2(k-1)-11g=2d-90g-4\ \ge\ n-2 ,
+ M_d-2(k-1)-11g=2d-90g+2\ \ge\ n-2 ,
 \]
 so $W$ meets $H_{p_{j+1}}$ by the projective dimension theorem. By induction on $j$ the intersection of $Y$ with all $k$ linear sections is nonempty.
 
@@ -120,7 +120,7 @@ Now take $j=k$ and a general point of a component $W$. The summand in \eqref{exc
 \end{proof}
 
 \section{Global correction with jets held fixed}
-Fix a tuple from Lemma \ref{select} and write $F=sG$ with $G$ a tuple in $V\otimes H^0(M)$, $M=L(-C-D)$. Write $d_0=\deg M\ge30g+3$. At the points of $D$ keep the Taylor coefficients of the four sections through order $m_p+1$, $m_p=\ord_p D$. In the target keep coefficients through order $2m_p$. Set
+Fix a tuple from Lemma \ref{select} and write $F=sG$ with $G$ a tuple in $V\otimes H^0(M)$, $M=L(-C-D)$. Write $d_0=\deg M\ge30g$. At the points of $D$ keep the Taylor coefficients of the four sections through order $m_p+1$, $m_p=\ord_p D$. In the target keep coefficients through order $2m_p$. Set
 \[
  U_0=V\otimes H^0(L(-D-2R)),\qquad
  T_0=H^0(KL^2(-2D-R)).
@@ -144,9 +144,9 @@ For regular local sections define $\mathcal P=\ker(V\otimes M\to M^2)$ by pairin
 \]
 On $\mathcal P$ the operator is the bundle map given by $-2\omega(G',-)dz$. In a normalized frame $G'=z^{b_p}U$ with $G,U$ independent. They span a Lagrangian plane, giving the kernel and image as stated. Modulo $G$, the class of $U$ is the image of $z^{-b_p}\partial_z$.
 
-Now $\deg P=c-2r\ge4g$. Twisting by $P$ kills the first cohomology of both outer terms of the second sequence, since $2-2g+b+\deg P>2g-2$. Thus $H^1(\mathcal J(P))=0$. The rightmost term of the first sequence after twisting has degree $2g-2+2d_0-b+\deg P>2g-2$, so $H^1(\mathcal P(P))=0$ as well. Every $a\in H^0(M^2(P))$ lifts, and every error in $H^0(KM^2(P-B))$ can be corrected without changing $a$. Only the restriction of $D_G$ to the kernel of the pairing is twisted as a bundle map. On arbitrary meromorphic sections one uses the differential operator itself.
+Now $\deg P=c-2r\ge4g-3$. Twisting by $P$ kills the first cohomology of both outer terms of the second sequence, since $\deg P\ge4g-3>2g-2$ and $2-2g+b+\deg P\ge2g-1$. Thus $H^1(\mathcal J(P))=0$. The rightmost term of the first sequence after twisting has degree $2g-2+2d_0-b+\deg P>2g-2$, so $H^1(\mathcal P(P))=0$ as well. Every $a\in H^0(M^2(P))$ lifts, and every error in $H^0(KM^2(P-B))$ can be corrected without changing $a$. Only the restriction of $D_G$ to the kernel of the pairing is twisted as a bundle map. On arbitrary meromorphic sections one uses the differential operator itself.
 
-It remains to choose $a$. At each point of $C$ prescribe its polar coefficient to match the double pole of $\eta$ by differentiation. No simple pole needs to be matched there since $C$ avoids $B$. At each point outside $C$ in the support of $B+R$, put $j=b_p+2\ord_p R$. In a normalized frame prescribe the primitive of $\eta$ with constant term zero modulo $z^{j+1}$. At $R$ this vanishes to order at least two as required. The number of coefficients prescribed on $M^2(P)$ is at most $c+2b+r$: the cost at $R$ is $b_p+1$ and elsewhere on $B$ it is $b_p+1$. The remaining degree is at least $2d_0-2b-3r\ge5g+6>2g-2$, so all these jets can be interpolated. For any lift the pairing term has at most simple poles at $C$ and vanishes to order at least $j$ at the other prescribed points. Thus the error is in the required correction space.
+It remains to choose $a$. At each point of $C$ prescribe its polar coefficient to match the double pole of $\eta$ by differentiation. No simple pole needs to be matched there since $C$ avoids $B$. At each point outside $C$ in the support of $B+R$, put $j=b_p+2\ord_p R$. In a normalized frame prescribe the primitive of $\eta$ with constant term zero modulo $z^{j+1}$. At $R$ this vanishes to order at least two as required. The number of coefficients prescribed on $M^2(P)$ is at most $c+2b+r$: the cost at $R$ is $b_p+1$ and elsewhere on $B$ it is $b_p+1$. The remaining degree is at least $2d_0-2b-3r\ge5g>2g-2$, so all these jets can be interpolated. For any lift the pairing term has at most simple poles at $C$ and vanishes to order at least $j$ at the other prescribed points. Thus the error is in the required correction space.
 \end{proof}
 
 \section{The residual local equations}
@@ -201,13 +201,13 @@ The variable sets are disjoint across points. For the positive integral weight f
 
 \section{Removing the common zeros}
 \begin{proof}[Proof of Theorem \ref{main}]
-For $d\ge89g+3$, every component of $Z(L)$ contains a point as in Lemma \ref{select}. Proposition \ref{height} bounds its dimension by
+For $d\ge89g-3$, every component of $Z(L)$ contains a point as in Lemma \ref{select}. Proposition \ref{height} bounds its dimension by
 \[
  4h^0(L)-h^0(KL^2)-11=2d-5g-6=M_d.
 \]
 The lower bound in Section 2 therefore gives pure dimension on the compactification.
 
-For $d\ge100g+3$, suppose a component has general common divisor of degree $a>0$. By Lemma \ref{finite} its dimension is at most $N-a$ because the zero divisor of $\Lambda$ contains twice this moving divisor. Thus $a\le11g$. Now $d-a\ge89g+3$, so the compactified result applies to every $L(-A)$ with $\deg A=a$. The locus under consideration is covered by the family of $Z(L(-A))$ over the symmetric product $X^{(a)}$. Multiplication by the canonical section of $\OO(A)$ on the support gives the required inclusion, since the Gaussian equation is multiplied by its square. This family has dimension at most
+For $d\ge100g-3$, suppose a component has general common divisor of degree $a>0$. By Lemma \ref{finite} its dimension is at most $N-a$ because the zero divisor of $\Lambda$ contains twice this moving divisor. Thus $a\le11g$. Now $d-a\ge89g-3$, so the compactified result applies to every $L(-A)$ with $\deg A=a$. The locus under consideration is covered by the family of $Z(L(-A))$ over the symmetric product $X^{(a)}$. Multiplication by the canonical section of $\OO(A)$ on the support gives the required inclusion, since the Gaussian equation is multiplied by its square. This family has dimension at most
 \[
  a+M_{d-a}=M_d-a<M_d ,
 \]
