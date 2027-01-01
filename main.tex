@@ -36,7 +36,7 @@ For $d\ge100g-3$ the space $\mathcal X(L)$ is nonempty of pure dimension $2d-5g+
 
 Through the twistor correspondence, linearly full horizontal holomorphic curves of degree $d$ in $\PP^3$ correspond to the branched superminimal immersions of $X$ into the round four-sphere of degree $d$ that are not totally geodesic, with one copy for each orientation \cite[Section 1.4]{C}. Theorem \ref{main} therefore says that the nontotally geodesic part of the space of branched superminimal immersions of $X$ into $S^4$ of degree $d$ has pure complex dimension $2d-4g+4$ for $d\ge100g-3$. For large degrees this was conjectured by Chi and Mo \cite[p.~671]{CM}, without a specified bound on the degree, and it is the case $n=2$ of \cite[Conjecture 1.2]{C}.
 
-Chi and Mo proved that, for $d\ge2g$, every irreducible component has dimension between $2d-4g+4$ and $2d-g+4$, the upper value being attained by the totally geodesic component \cite[Theorem 5]{CM}. For tori of degree six they showed that every nontotally geodesic component has dimension $12$ \cite[Proposition 9]{CM}. Chi proved that the lower value is attained by at least one component for $d=8g+1+3k$ \cite[Theorem 1]{Chi}, and Caniato constructed families of the predicted dimension along a sequence of degrees in every even-dimensional sphere \cite[Theorem 1.1]{C}. For $g=1$ the conclusion of Theorem \ref{main} holds for all $d\ge6$ \cite{M1}. For all $n\ge2$ and sufficiently large $d$, without an explicit bound, the pure dimension statement is proved in \cite{M2}. The numerical cutoffs here are sufficient bounds. The source and its complex structure remain fixed. No assertion about smoothness everywhere is needed.
+Chi and Mo proved that, for $d\ge2g$, every irreducible component has dimension between $2d-4g+4$ and $2d-g+4$, the upper value being attained by the totally geodesic component \cite[Theorem 5]{CM}. For $d\ge\max\{2g,g+2\}$ Loo showed that the whole space, including the totally geodesic maps, is path-connected of dimension $2d-g+4$ \cite{Lo2}. For tori of degree six they showed that every nontotally geodesic component has dimension $12$ \cite[Proposition 9]{CM}. Chi proved that the lower value is attained by at least one component for $d=8g+1+3k$ \cite[Theorem 1]{Chi}, and Caniato constructed families of the predicted dimension along a sequence of degrees in every even-dimensional sphere \cite[Theorem 1.1]{C}. For $g=1$ the conclusion of Theorem \ref{main} holds for all $d\ge6$ \cite{M1}. For all $n\ge2$ and sufficiently large $d$, without an explicit bound, the pure dimension statement is proved in \cite{M2}. The numerical cutoffs here are sufficient bounds. The source and its complex structure remain fixed. No assertion about smoothness everywhere is needed.
 
 \begin{remark}
 Some lower bound on the degree is necessary when $g\ge2$. Let $\pi:X\to\PP^1$ be a morphism of degree $e\ge2$. Chi and Mo used pullbacks along the hyperelliptic double covering to describe horizontal curves of small degree \cite[Section 4]{CM}. For $k\ge3$ the full horizontal maps $f:\PP^1\to\PP^3$ of degree $k$ form a nonempty space of pure dimension $2k+4$ \cite{Lo,Ve}. The map $f\mapsto f\circ\pi$ is injective, and $f\circ\pi$ is again full and horizontal, of degree $ek$. Thus $\mathcal X_{ek}$ has a component of dimension at least $2k+4$. For $d=ek$ this is larger than $2d-4g+4$ exactly when $k(e-1)<2g$, that is, when $d<2ge/(e-1)$. Hence the conclusion of Theorem \ref{main} fails in every degree $d$ divisible by $e$ with
@@ -44,9 +44,9 @@ Some lower bound on the degree is necessary when $g\ge2$. Let $\pi:X\to\PP^1$ be
  3e\le d<\frac{2ge}{e-1}.
 \]
 
-For hyperelliptic $X$ and $e=2$ these are the even degrees $6\le d<4g$. In particular a bound that is valid for all curves of genus $g\ge2$ must exceed $4g-2$. For trigonal $X$ and $e=3$ they are the degrees divisible by three with $9\le d<3g$. In general let $\gamma$ be the gonality of $X$. By Brill--Noether theory $\gamma\le(g+3)/2$, so $3(\gamma-1)<2g$ as soon as $g\ge4$. Hence for every curve of genus $g\ge4$, and for every hyperelliptic curve of genus two or three, the conclusion of Theorem \ref{main} fails in degree $3\gamma$.
+For hyperelliptic $X$ and $e=2$ these are the even degrees $6\le d<4g$. In particular a bound that is valid for all curves of genus $g\ge2$ must exceed $4g-2$. For trigonal $X$ and $e=3$ they are the degrees divisible by three with $9\le d<3g$. In general let $\delta$ be the gonality of $X$. By Brill--Noether theory $\delta\le(g+3)/2$, so $3(\delta-1)<2g$ as soon as $g\ge4$. Hence for every curve of genus $g\ge4$, and for every hyperelliptic curve of genus two or three, the conclusion of Theorem \ref{main} fails in degree $3\delta$.
 
-The bound $2ge/(e-1)$ decreases with $e$, so all degrees obtained in this way lie below $2g\gamma/(\gamma-1)$. For a curve of the maximal gonality $\lfloor(g+3)/2\rfloor$, in particular for a general curve, this is at most $2g+4$. We do not know what happens for $4g-2<d<100g-3$, nor whether a smaller bound depending on the gonality suffices.
+The bound $2ge/(e-1)$ decreases with $e$, so all degrees obtained in this way lie below $2g\delta/(\delta-1)$. For a curve of the maximal gonality $\lfloor(g+3)/2\rfloor$, in particular for a general curve, this is at most $2g+4$. For $g\ge2$ we do not know what happens in general for $4g-2<d<100g-3$, nor whether a smaller bound depending on the gonality suffices.
 \end{remark}
 
 \section{Two linear maps on alternating tensors}
@@ -84,7 +84,7 @@ There is a point of $Y$ with common divisor $A=C+D$ and residual branch divisor 
 \begin{proof}
 Consider the condition that all sections in the support vanish at a point $p$. This means $\iota_{\mathrm{ev}_p}\alpha=0$ in a local frame. This contraction lands in $H^0(L(-2p))$: its value vanishes by skew symmetry, and its derivative vanishes by $\gamma(\alpha)=0$. Thus the condition defines a linear section $H_p$ of codimension at most $n-2$ in the ambient projective kernel. On the rank-four variety it is locally given by at most four equations, by evaluating a local basis of the support.
 
-Fix $0\le j\le k$ and suppose that $Y\cap H_{p_1}\cap\dots\cap H_{p_j}$ is nonempty. Let $W$ be any of its irreducible components, so $W=Y$ if $j=0$. At a general point of $W$ write $m_i=\ord_{p_i}A\ge1$, $b_i=\ord_{p_i} B\ge0$ for $i\le j$. Write $u,v$ for the degrees of $A,B$ outside $p_1,\dots,p_j$. These discrete data can be fixed on a dense constructible subset, by stratifying by the common divisor and the zeros of the residual derivative.
+Fix $0\le j\le k$ and suppose that $Y\cap H_{p_1}\cap\dots\cap H_{p_j}$ is nonempty. Let $W$ be any of its irreducible components, so $W=Y$ if $j=0$. At a general point of $W$ write $m_i=\ord_{p_i}A\ge1$, $b_i=\ord_{p_i} B\ge0$ for $i\le j$. Write $\mu,\nu$ for the degrees of $A,B$ outside $p_1,\dots,p_j$. These discrete data can be fixed on a dense constructible subset, by stratifying by the common divisor and the zeros of the residual derivative.
 
 We refine the bound of four local equations. In local frames on $Y$, the identities $\omega(F,F')=\omega(F,F'')=0$ give two linear relations on the four entries of $F(p_i)$ with coefficients depending regularly on the tuple. When $m_i=1,b_i=0$, the vectors $F'(p_i),F''(p_i)$ are independent, by factoring out the simple zero. When $m_i=1,b_i>0$ the first vector is nonzero, and when $m_i=2$ the second vector is nonzero. Inverting the corresponding minors eliminates entries in the ideal of the common zero. Hence
 \[
@@ -97,13 +97,17 @@ We refine the bound of four local equations. In local frames on $Y$, the identit
 \]
 This is the height bound for the ideal generated by the remaining entries on $Y$ and works even at singular points of $Y$.
 
-By Lemma \ref{finite}, the dimension of $W$ is bounded by that of its family of zero divisors of degree $N=2d+6g-6$. They contain $2\sum_i(m_i+b_i)p_i$ and twice an unspecified divisor of degree $u+v$. The latter divisor moves in at most $u+v$ parameters. Allowing the rest of the zeros to move freely gives
+By Lemma \ref{finite}, the dimension of $W$ is bounded by that of its family of zero divisors of degree $N=2d+6g-6$. On the dense subset where the discrete data are fixed, these divisors have the form
 \[
- \dim W\le N-2\sum_{i\le j}(m_i+b_i)-u-v .
+ 2\sum_{i\le j}(m_i+b_i)p_i+2E_1+E_2,\qquad \deg E_1=\mu+\nu,\quad \deg E_2=N-2\sum_{i\le j}(m_i+b_i)-2(\mu+\nu),
+\]
+with $E_1,E_2$ effective. The divisor $E_1$ moves in at most $\mu+\nu$ parameters. Allowing $E_2$ to move freely gives
+\[
+ \dim W\le N-2\sum_{i\le j}(m_i+b_i)-\mu-\nu .
 \]
 Combining the estimates yields
 \begin{equation}\label{excess}
- \sum_{i\le j} \big(2m_i+2b_i-e_i\big)+u+v\le N-M_d=11g .
+ \sum_{i\le j} \big(2m_i+2b_i-e_i\big)+\mu+\nu\le N-M_d=11g .
 \end{equation}
 
 In each of the cases defining $e_i$ one has $e_i\le m_i+b_i+1$, that is, $e_i-2\le 2m_i+2b_i-e_i$. Thus \eqref{excess} gives $\sum_{i\le j}e_i\le2j+11g$ and
@@ -217,13 +221,14 @@ Finally the parameter space of independent base point free projective tuples ove
 \end{proof}
 
 \paragraph{Disclosure.}
-OpenAI Codex assisted with the mathematical arguments, drafting and the computer checks. Claude assisted with the literature review, a check of the argument and the sharpening of the degree bound in version 1.2. This preprint has not undergone independent human peer review.
+OpenAI Codex assisted with the mathematical arguments, drafting and the computer checks. Claude assisted with the literature review, a check of the argument and the sharpening of the degree bound in version 1.2. The computer checks are Gr\"obner basis computations which confirm, for $m\le4$, the codimension $2m+1$ of the initial equations in the proof of Proposition \ref{height}. The proof does not use them. This preprint has not undergone independent human peer review.
 
 \begin{thebibliography}{9}
 \bibitem{CM} Q.-S. Chi and X. Mo, The moduli space of branched superminimal surfaces of a fixed degree, genus and conformal structure in the four-sphere, Osaka J. Math. 33 (1996), 669--696. \url{https://doi.org/10.18910/6329}
 \bibitem{Chi} Q.-S. Chi, The dimension of the moduli space of superminimal surfaces of a fixed degree and conformal structure in the 4-sphere, Tohoku Math. J. 52 (2000), 299--308. \url{https://doi.org/10.2748/tmj/1178224613}
 \bibitem{C} R. Caniato, High-Dimensional Families of Minimal Surfaces of Arbitrary Genus in Round Spheres, preprint (2026). \url{https://arxiv.org/abs/2609.09016}
 \bibitem{Lo} B. Loo, The space of harmonic maps of $S^2$ into $S^4$, Trans. Amer. Math. Soc. 313 (1989), 81--102.
+\bibitem{Lo2} B. Loo, Moduli space of branched superminimal immersions of a compact Riemann surface into $S^4$, J. Austral. Math. Soc. Ser. A 66 (1999), 32--50. \url{https://doi.org/10.1017/S1446788700036259}
 \bibitem{M1} A. Maeda, Pure dimension of spaces of superminimal tori in the four-sphere, preprint (2026). \url{https://doi.org/10.5281/zenodo.25520690}
 \bibitem{M2} A. Maeda, Pure dimension of the space of full superminimal surfaces in an even-dimensional sphere, preprint (2026). \url{https://doi.org/10.5281/zenodo.25530318}
 \bibitem{Ve} J.-L. Verdier, Applications harmoniques de $S^2$ dans $S^4$, in: Geometry today (Rome, 1984), Progr. Math. 60, Birkh\"auser, 1985, 267--282.
